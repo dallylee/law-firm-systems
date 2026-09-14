@@ -3,24 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dashboard | Ponuda za Andreja</title>
+  <title>Nadzorna ploča | Rješenja za odvjetničke urede</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body class="theme-dashboard">
   <header class="topbar">
     <div class="topbar-inner">
-      <div class="brand">
-        <span class="brand-kicker">Pripremljeno za Andreja</span>
-        <span class="brand-name">Sigurna upravljacka ploca</span>
-      </div>
       <nav class="site-nav" aria-label="Glavna navigacija">
         <a href="index.html">Pregled</a>
         <a href="email-triage.html">E-mail triage</a>
         <a href="dokumentna-baza.html">Dokumentna baza</a>
-        <a href="dashboard.html">Dashboard</a>
+        <a href="dashboard.html">Nadzorna ploča</a>
         <a href="osobni-asistent.html">Osobni asistent</a>
-        <a href="ai-sustav.html">Zakljucak</a>
+        <a href="ai-sustav.html">Zaključak</a>
       </nav>
     </div>
   </header>
@@ -30,15 +26,11 @@
       <div class="hero-grid">
         <div>
           <span class="eyebrow">Ponuda 3</span>
-          <h1>Dashboard za svakodnevne operacije na jednom mjestu.</h1>
-          <p class="hero-lead">
-            Dashboard je opcionalni dodatak koji objedinjuje alate koji već postoje: e-mail, kalendar, zadatke,
-            podsjetnike i pretragu dokumenata. Nije nužan za rad sustava, nego služi kao praktični sloj kad ima smisla
-            sve gledati iz jednog sigurnog sučelja.
-          </p>
+          <h1>Današnje obveze i promjene od jučer, u jednom pregledu.</h1>
+          <p class="hero-lead">Vaš digitalni komandni centar. Ujutro otvorite nadzornu ploču i na jednom ekranu vidite sva današnja ročišta, evidentirane rokove i poruke koje čekaju vaš odgovor. Iz pregleda možete odmah prijeći na rješavanje zadataka.</p>
           <div class="action-row">
-            <a class="button-link" href="upravljacka ploca.pdf">Izvorni PDF</a>
-            <a class="button-link secondary" href="osobni-asistent.html">Sljedeća ponuda</a>
+            <a class="button-link" href="#jutarnji-pregled">Pogledajte jutarnji pregled</a>
+            <a class="button-link secondary" href="osobni-asistent.html">Sljedeće rješenje</a>
           </div>
           <div class="hero-meta">
             <article class="meta-card">
@@ -46,126 +38,75 @@
               <span class="meta-value">Opcionalni dodatak</span>
             </article>
             <article class="meta-card">
-              <span class="meta-label">Okruzenje</span>
-              <span class="meta-value">Microsoft 365 i Exchange</span>
+              <span class="meta-label">Okruženje</span>
+              <span class="meta-value">Puna integracija s Microsoft 365 i Exchange sustavima</span>
             </article>
             <article class="meta-card">
               <span class="meta-label">Vrijednost</span>
-              <span class="meta-value">Jedno sigurno sucelje za svakodnevni pregled</span>
+              <span class="meta-value">Praćenje rokova, neodgovorenih mailova i novih dokumenata bez prebacivanja između aplikacija.</span>
             </article>
           </div>
+          <p class="cost-context">Nadzorna ploča je opcionalni dodatak. Izrada i implementacija ugovaraju se prema opsegu projekta, složenosti i potrebnim integracijama. Eventualni troškovi vanjskih servisa procjenjuju se zasebno, prema hostingu, broju korisnika i povezanim izvorima. Postojeći zajednički servisi mogu se ponovno koristiti, pa se njihov trošak ne zbraja za svaki modul.</p>
         </div>
         <figure class="hero-figure">
-          <img src="dashboard.png" alt="Infografika dashboarda">
-          <figcaption class="figure-caption">Dashboard kao objedinjeni pregled za poštu, kalendar, zadatke i dokumente.</figcaption>
+          <img src="dashboard-troskovi.png" alt="Infografika dashboarda">
+          <figcaption class="figure-caption">Dashboard kao objedinjeni pregled za poštu, kalendar, zadatke i dokumente. Troškovi dodatnih servisa procjenjuju se prema opsegu; izrada i implementacija ugovaraju se zasebno.</figcaption>
         </figure>
       </div>
     </section>
 
     <div class="page-layout">
       <div class="content-stack">
-        <section class="content-panel" data-toc="Sažetak">
-          <h2>Sažetak</h2>
-          <div class="fact-grid">
-            <article class="fact-card">
-              <span class="fact-label">Sto jest</span>
-              <strong>Kontrolni centar za dnevni rad</strong>
-              <p>Jedno mjesto za pregled mailova, sastanaka, zadataka, rokova i pretrage dokumenata.</p>
-            </article>
-            <article class="fact-card">
-              <span class="fact-label">Sto nije</span>
-              <strong>Nije temelj cijelog sustava</strong>
-              <p>Dokumenti, e-mail triage i osobni AI mogu raditi i bez dashboarda.</p>
-            </article>
-            <article class="fact-card">
-              <span class="fact-label">Kada ima smisla</span>
-              <strong>Kad jedan ekran stvarno stedi vrijeme</strong>
-              <p>Najvise vrijedi kad postoji potreba za objedinjavanjem vise dnevnih tokova rada.</p>
-            </article>
+        <section class="content-panel" id="jutarnji-pregled" data-toc="Jutarnji pregled">
+          <span class="example-label">Ilustrativni prikaz · izmišljeni podaci</span>
+          <h2>08:30 · Prije prvog sastanka</h2>
+          <div class="day-preview">
+            <div class="day-preview__header"><strong>Danas u uredu</strong><span>Pregled povezanih izvora</span></div>
+            <div class="day-preview__grid">
+              <article><span class="example-label">Kalendar</span><h3>10:00 sastanak · 12:00 ročište</h3><p>Jasan pregled sastanaka i ročišta za taj dan.</p></article>
+              <article><span class="example-label">Evidentirani rokovi</span><h3>Dopuna dokumentacije do petka</h3><p>Što je danas prioritet (npr. Dopuna dokumentacije do petka).</p></article>
+              <article><span class="example-label">E-mail</span><h3>2 poruke čekaju odgovor</h3><p>Točan broj poruka koje hitno traže vaš odgovor.</p></article>
+              <article><span class="example-label">Novo od jučer</span><h3>3 dokumenta uz aktivne predmete</h3><p>Pregled svih dokumenata koji su dodani u aktivne predmete dok niste bili u uredu.</p></article>
+              <article><span class="example-label">Dogovorene obveze</span><h3>Javiti se nakon dostave priloga</h3><p>Podsjetnik je povezan s porukom u kojoj je dogovor nastao.</p></article>
+              <article><span class="example-label">Zadatak koji kasni</span><h3>Provjera nacrta ugovora</h3><p>Vidljivi su prethodni rok, zadužena osoba i posljednja bilješka.</p></article>
+            </div>
           </div>
+          <p class="cost-context">Prikaz ovisi o povezanim izvorima i njihovoj ažurnosti. Vrijeme posljednjeg osvježavanja i nedostupni izvori mogu se označiti u sučelju, kako izostanak podatka ne bi izgledao kao da nema obveza.</p>
         </section>
 
-        <section class="content-panel" data-toc="Sto objedinjuje">
-          <h2>Sto objedinjuje</h2>
+        <section class="content-panel" data-toc="Od pregleda do radnje">
+          <h2>Iz pregleda izravno u akciju</h2>
           <div class="list-grid">
-            <article class="list-card">
-              <span class="fact-label">Komunikacija</span>
-              <ul>
-                <li>pregled, čitanje i organizacija dolazne pošte unutar platforme</li>
-                <li>prikaz e-mail trijaže bez stalnog prebacivanja između alata</li>
-                <li>podrška za dijeljene i delegirane sandučiće prema dozvolama</li>
-              </ul>
-            </article>
-            <article class="list-card">
-              <span class="fact-label">Dnevni pregled</span>
-              <ul>
-                <li>nadolazeći sastanci i kalendarski događaji</li>
-                <li>zadaci, akcijske točke i praćenje napretka</li>
-                <li>podsjetnici i važni rokovi na jednom mjestu</li>
-              </ul>
-            </article>
-            <article class="list-card">
-              <span class="fact-label">Pretraga i AI</span>
-              <ul>
-                <li>centralna traka za brzu pretragu dokumenata i informacija</li>
-                <li>mogućnost zaštićenog područja za osobni AI asistent</li>
-                <li>upiti, sažeci i preporuke bez otvaranja više aplikacija</li>
-              </ul>
-            </article>
+            <article class="list-card"><h3>Uz ročište otvorite pripremu</h3><p>Jednim klikom prelazite na povezani predmet, bilješke i zadnji zapisnik.</p></article>
+            <article class="list-card"><h3>Uz poruku provjerite zahtjev</h3><p>Iz sažetka otvarate izvornu poruku u Outlooku i odgovarate.</p></article>
+            <article class="list-card"><h3>Uz zadatak provjerite status</h3><p>Odmah vidite tko je od kolega zadužen za posao i u kojoj je fazi.</p></article>
           </div>
         </section>
 
-        <section class="content-panel" data-toc="Tehnicka uskladenost">
-          <h2>Tehnicka uskladenost</h2>
+        <section class="content-panel" data-toc="Izvori i pristup">
+          <h2>Podaci dolaze iz alata koje ured koristi</h2>
           <div class="split-grid">
-            <article class="list-card">
-              <span class="fact-label">Microsoft 365 i Exchange</span>
-              <ul>
-                <li>Microsoft Graph API daje pristup pošti, kalendaru i zadacima</li>
-                <li>moguća je objedinjena pretraga Outlook sadržaja i Microsoft 365 datoteka</li>
-                <li>rješenje je prilagođeno standardnim poslovnim Microsoft okruženjima</li>
-              </ul>
-            </article>
-            <article class="list-card">
-              <span class="fact-label">Dozvole i pristup</span>
-              <ul>
-                <li>precizno podešavanje prava pristupa</li>
-                <li>kontrola pristupa i revizijska sljedivost</li>
-                <li>jasno odvojeni korisnici, podaci i razine ovlasti</li>
-              </ul>
-            </article>
+            <article class="list-card"><h3>Microsoft 365 i Outlook</h3><p>Pošta, kalendar, zadaci i datoteke mogu se povezati putem dostupnih integracija. Prije izrade provjerava se konkretno Microsoft 365 / Exchange okruženje, uključujući dijeljene sandučiće.</p></article>
+            <article class="list-card"><h3>Prava prema korisniku i predmetu</h3><p>Određuje se tko može vidjeti poruke, dokumente i zadatke. Za druge evidencije predmeta provjerava se postoji li podržan pristup podacima ili je potreban dodatni razvoj.</p></article>
           </div>
         </section>
 
-        <section class="content-panel" data-toc="AI modul i sigurnost">
-          <h2>AI modul i sigurnost</h2>
+        <section class="content-panel" data-toc="Nadzorna ploča i asistent">
+          <h2>Ploča prikazuje stanje, asistent priprema pregled</h2>
           <div class="split-grid">
-            <article class="quote-card">
-              <p>
-                Dashboard može uključivati i zaštićeno područje za osobni AI asistent: upiti, sažeci, pretrage,
-                podsjetnici i preporuke za sljedeće korake unutar iste platforme.
-              </p>
-            </article>
-            <article class="list-card">
-              <span class="fact-label">Sigurnosni okvir</span>
-              <ul>
-                <li>visoka razina kontrole pristupa i transparentnosti</li>
-                <li>jasno definirane dozvole za podatke i funkcije</li>
-                <li>siguran privatni kontrolni centar, ne otvoreni javni alat</li>
-              </ul>
-            </article>
+            <article class="list-card"><h3>Kad sami otvarate pregled</h3><p>Nadzorna ploča prikazuje obveze i promjene iz povezanih alata. Prikladna je kad tijekom dana trebate provjeravati više predmeta i članova tima.</p></article>
+            <article class="list-card"><h3>Kad želite poruku u dogovoreno vrijeme</h3><p>Privatni AI asistent može pripremiti jutarnji ili večernji sažetak i dostaviti ga odabranim kanalom. Taj se dio može uvesti zasebno, bez nadzorne ploče.</p></article>
           </div>
         </section>
 
         <section class="cta-panel" data-toc="Prijelaz dalje">
-          <h2>Kako ovo sjeda u ostatak ponude</h2>
+          <h2>Kako se ovo uklapa u ostatak ponude</h2>
           <p class="lede">
-            Dashboard je praktični dodatak. Ako postoji potreba za jednim ekranom, vrijedi ga uključiti. Ako ne postoji,
-            ostale tri ponude i dalje stoje čvrsto same za sebe.
+            Ako dnevni pregled u postojećim alatima već odgovara uredu, nadzorna ploča nije nužna. Dokumentna baza, e-mail trijaža i privatni asistent mogu se uvoditi neovisno.
           </p>
           <div class="action-row">
-            <a class="button-link" href="osobni-asistent.html">Nastavi na osobni AI</a>
-            <a class="button-link secondary" href="ai-sustav.html">Preskoči na zakljucak</a>
+            <a class="button-link" href="osobni-asistent.html">Pogledajte AI asistenta</a>
+            <a class="button-link secondary" href="ai-sustav.html">Opcije i troškovi</a>
           </div>
         </section>
       </div>
@@ -174,7 +115,7 @@
 
   <footer class="site-footer">
     <div class="site-footer-inner">
-      <p>Izvorni dokument: <a href="upravljacka ploca.pdf">upravljacka ploca.pdf</a></p>
+      <p>© 2026 Studio Dali. Sva prava pridržana.</p>
     </div>
   </footer>
 
